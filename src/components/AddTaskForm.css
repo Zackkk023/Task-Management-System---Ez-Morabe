@@ -1,0 +1,54 @@
+.add-task-card {
+  margin-top: 14px;
+  border: 1px solid var(--line-soft);
+  border-radius: 16px;
+  padding: 16px;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+  transition: box-shadow 200ms ease, transform 200ms ease;
+}
+
+.add-task-card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.09);
+}
+
+.add-task-card h2 {
+  margin: 0 0 12px;
+}
+
+.add-task-form {
+  display: grid;
+  gap: 12px;
+}
+
+.add-task-form label {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.add-task-form input,
+.add-task-form select,
+.add-task-form textarea {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px;
+  font: inherit;
+  background: #fff;
+}
+
+.add-task-form textarea {
+  resize: vertical;
+}
+
+.add-task-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+@media (min-width: 721px) {
+  .add-task-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

@@ -1,0 +1,68 @@
+.my-invites-card {
+  border: 1px solid var(--line-soft);
+  border-radius: 16px;
+  background: #ffffff;
+  padding: 14px;
+  margin-bottom: 12px;
+}
+
+.my-invites-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.my-invites-header h2 {
+  margin: 0;
+}
+
+.my-invites-header p {
+  margin: 6px 0 0;
+  color: var(--ink-muted);
+  font-size: 13px;
+}
+
+.my-invites-list {
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+
+.my-invites-item {
+  border: 1px solid var(--line-soft);
+  border-radius: 12px;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: flex-start;
+  background: var(--panel-2);
+}
+
+.my-invites-item p {
+  margin: 4px 0 0;
+  color: var(--ink-muted);
+  font-size: 13px;
+}
+
+@media (max-width: 720px) {
+  .my-invites-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .my-invites-header button {
+    width: 100%;
+  }
+
+  .my-invites-item {
+    flex-direction: column;
+  }
+
+  .my-invites-item button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,146 @@
+.planning-card {
+  margin-top: 14px;
+  border: 1px solid var(--line-soft);
+  border-radius: 16px;
+  background: var(--panel);
+  padding: 14px;
+}
+
+.planning-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.planning-header h3 {
+  margin: 0;
+}
+
+.planning-header p {
+  margin: 4px 0 0;
+  color: var(--ink-muted);
+  font-size: 13px;
+}
+
+.planning-grid {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.planning-section {
+  border: 1px solid var(--line-soft);
+  border-radius: 12px;
+  background: var(--panel-2);
+  padding: 10px;
+}
+
+.planning-section h4 {
+  margin: 0 0 10px;
+}
+
+.planning-form {
+  display: grid;
+  gap: 8px;
+}
+
+.planning-form label {
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.planning-form input,
+.planning-form select,
+.planning-form textarea {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  padding: 8px 10px;
+  font: inherit;
+}
+
+.planning-form textarea {
+  resize: vertical;
+}
+
+.planning-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.planning-list {
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+
+.planning-item {
+  border: 1px solid var(--line-soft);
+  border-radius: 10px;
+  background: #fff;
+  padding: 9px 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.planning-item-main {
+  display: grid;
+  gap: 4px;
+}
+
+.planning-item-main p {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: 12px;
+}
+
+.planning-actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+@media (max-width: 980px) {
+  .planning-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .planning-header button {
+    width: 100%;
+  }
+
+  .planning-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 641px) {
+  .planning-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .planning-item {
+    flex-direction: column;
+  }
+
+  .planning-actions {
+    width: 100%;
+    justify-content: stretch;
+  }
+
+  .planning-actions button {
+    width: 100%;
+  }
+}
